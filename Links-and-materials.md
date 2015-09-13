@@ -1,1 +1,8 @@
-Welcome to the niitm-linux-2015 wiki!
+На этой странице собраны полезные ссылки на учебные материалы и инструкции
+
+## Введение в Linux
+
+* [MOOC: введение в Linux](https://stepic.org/course/%D0%92%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-Linux-73/syllabus)
+* [Русский перевод книги ProGit](https://git-scm.com/book/ru/v1)
+* [Русское руководство по GNU make](http://rus-linux.net/nlib.php?name=/MyLDP/algol/gnu_make/gnu_make_3-79_russian_manual.html)
+* [Горячие клавиши в bash]
