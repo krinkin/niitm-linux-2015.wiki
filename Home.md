@@ -8,4 +8,5 @@
 
 ## Программирование в ядре
 
-http://www.tldp.org/LDP/lkmpg/2.6/html/index.html - The Linux Kernel Module Programming Guide
+* http://www.tldp.org/LDP/lkmpg/2.6/html/index.html - The Linux Kernel Module Programming Guide
+* https://www.kernel.org/doc/htmldocs/kernel-api/
