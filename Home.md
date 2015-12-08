@@ -5,6 +5,9 @@
 * [Русское руководство по GNU make](http://rus-linux.net/nlib.php?name=/MyLDP/algol/gnu_make/gnu_make_3-79_russian_manual.html)
 * [[Горячие клавиши в bash]]
 * [[Задания (модуль 1)]]
+* [[Задания (модуль 2)]]
+* [[Задания (модуль 3)]]
+
 
 ## Программирование в ядре
 
