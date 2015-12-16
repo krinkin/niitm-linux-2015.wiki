@@ -12,6 +12,7 @@
 
 ## Программирование в ядре
 
+* http://rus-linux.net/MyLDP/BOOKS/Linux_Device_Drivers_3_ru.pdf - Русский перевод Linux Device Drivers (3-я редакция) 
 * http://www.tldp.org/LDP/lkmpg/2.6/html/index.html - The Linux Kernel Module Programming Guide
 * http://rus-linux.net/MyLDP/BOOKS/Essential_Linux_Device_Drivers_ru.pdf - Русский перевод (главы: Драйвера ввода, видео, звука).
 * https://www.kernel.org/doc/htmldocs/kernel-api/
